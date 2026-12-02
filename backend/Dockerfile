@@ -6,7 +6,7 @@
 # 비밀값은 이미지에 넣지 않고 실행 환경의 환경변수로 받는다(.dockerignore가 .env를 뺀다).
 
 # CI(.github/workflows/ci.yml)와 같은 Python 3.14. 태그가 가리키는 이미지가 바뀌지 않게 digest로 고정한다.
-FROM python:3.14-slim@sha256:9aaa474097d094040649f2162a627c0049b408f52138d980916788d80f04802f
+FROM python:3.14-slim@sha256:f57c4c23b985d95deea5bc5249e2f9c8a512b4cc9d5d3fd31900cbd2f5f0a604
 
 # 로그를 버퍼 없이 바로 내보내 컨테이너 로그(CloudWatch 등)에 즉시 남게 하고, .pyc 파일은 만들지 않는다.
 # 자전거 수집 작업의 파일 로그도 끈다. 컨테이너는 표준 출력 로그만 쓴다. .env가 다시 켜도 /app/logs를 만들 수
